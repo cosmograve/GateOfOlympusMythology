@@ -1,0 +1,12 @@
+{
+  "images" : [
+    {
+      "filename" : "god_artemis.png",
+      "idiom" : "universal"
+    }
+  ],
+  "info" : {
+    "author" : "xcode",
+    "version" : 1
+  }
+}

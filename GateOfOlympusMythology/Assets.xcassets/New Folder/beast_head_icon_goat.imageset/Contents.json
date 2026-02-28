@@ -1,0 +1,12 @@
+{
+  "images" : [
+    {
+      "filename" : "beast_head_icon_goat.png",
+      "idiom" : "universal"
+    }
+  ],
+  "info" : {
+    "author" : "xcode",
+    "version" : 1
+  }
+}

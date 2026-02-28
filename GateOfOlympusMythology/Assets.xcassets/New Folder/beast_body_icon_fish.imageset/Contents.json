@@ -1,0 +1,12 @@
+{
+  "images" : [
+    {
+      "filename" : "beast_body_icon_fish.png",
+      "idiom" : "universal"
+    }
+  ],
+  "info" : {
+    "author" : "xcode",
+    "version" : 1
+  }
+}
